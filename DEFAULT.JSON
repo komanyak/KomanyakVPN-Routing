@@ -34,7 +34,8 @@
     "geosite:faceit",
     "regexp:\\.ru$",
     "keyword:aviasales",
-    "keyword:kaspersky"
+    "keyword:kaspersky",
+    "keyword:avs.io"
   ],
   "DirectIp": [
     "geoip:private",
