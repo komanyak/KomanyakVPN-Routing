@@ -36,7 +36,8 @@
     "keyword:aviasales",
     "keyword:kaspersky",
     "keyword:avs.io",
-    "keyword:drinkit"
+    "keyword:drinkit",
+    "keyword:ifconfig.me"
   ],
   "DirectIp": [
     "geoip:private",
