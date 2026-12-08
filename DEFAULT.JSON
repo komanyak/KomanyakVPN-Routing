@@ -35,7 +35,8 @@
     "regexp:\\.ru$",
     "keyword:aviasales",
     "keyword:kaspersky",
-    "keyword:avs.io"
+    "keyword:avs.io",
+    "keyword:drinkit"
   ],
   "DirectIp": [
     "geoip:private",
