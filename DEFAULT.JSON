@@ -44,7 +44,8 @@
     "geoip:direct",
     "geoip:whitelist",
     "213.248.110.64/26",
-    "155.212.192.0/20"
+    "155.212.192.0/20",
+    "87.240.160.0/19"
   ],
   "ProxySites": [
     "geosite:google-play",
