@@ -42,7 +42,8 @@
   "DirectIp": [
     "geoip:private",
     "geoip:direct",
-    "geoip:whitelist"
+    "geoip:whitelist",
+    "213.248.110.64/26"
   ],
   "ProxySites": [
     "geosite:google-play",
