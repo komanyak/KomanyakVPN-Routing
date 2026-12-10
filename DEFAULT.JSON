@@ -37,7 +37,9 @@
     "keyword:kaspersky",
     "keyword:avs.io",
     "keyword:drinkit",
-    "keyword:ifconfig.me"
+    "keyword:ifconfig.me",
+    "keyword:dodois",
+    "keyword:tildacdn"
   ],
   "DirectIp": [
     "geoip:private",
